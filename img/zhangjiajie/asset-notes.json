@@ -1,0 +1,85 @@
+{
+  "provenance": "Original photographic-style illustrations made with the built-in image generation tool, using researched place-specific scenery. Illustrations are not verified documentary photographs.",
+  "assets": [
+    {
+      "file": "72-qilou.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of 72 Qilou. Scene: Actual 72 Qilou massive modern Tujia inspired high rise stepped building complex, many layered upturned tiled roof balconies and large central opening between two tall wings, warm gold illumination blue hour, frontal wide plaza view. Not a pagoda or ancient village. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "baofeng.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Baofeng Lake. Scene: Emerald Baofeng Lake enclosed tightly by steep lush forested rock walls, a small covered wooden sightseeing boat far midground, reflection, calm late morning, no urban buildings. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "fenghuang.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Fenghuang Ancient Town \u2014 nearby excursion. Scene: Actual Fenghuang ancient town Tuojiang River with long row of dark timber stilt houses on stone bank reflected in calm water and covered traditional bridge far background, blue twilight gold lights, no waterfall or mountain pillars. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "furong.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Furong Town \u2014 nearby excursion. Scene: Actual Furong Town wide waterfall dropping over semicircular cliff below dense traditional wooden houses with gray tiled roofs, foreground river, glowing warm village lights at dusk, realistic geographic layout. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "golden-whip.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Golden Whip Stream. Scene: Ground level clear shallow stony stream curving through lush broadleaf woodland, huge vertical sandstone cliff rising behind trees, tranquil shaded midday, no bridge. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "grand-canyon.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Zhangjiajie Grand Canyon & Glass Bridge. Scene: Actual Zhangjiajie Grand Canyon long straight glass deck suspension pedestrian bridge with white cables over deep forested canyon, oblique aerial view emphasizes transparent deck, daylight. No circular skywalk. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "huanglong.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Yellow Dragon Cave. Scene: Interior Huanglong Cave soaring vertical limestone chamber with exceptionally tall thin solitary stalagmite as main focus and dense stalactites ceiling, tasteful amber and blue artificial lights, dark underground pool. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "huangshizhai.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Huangshizhai. Scene: Broad sandstone plateau viewpoint with simple stone railing and traditional small hexagonal pavilion on left edge, surrounding rugged pillar mountains under clear late afternoon light, wide landscape. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "jiutian.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Jiutian Cave. Scene: Jiutian Cave underground large broad cavern filled with dense cream limestone stalagmite clusters and curtain like flowstone walls, eye level across stone visitor path, warm amber light, no tall isolated central column or blue pool. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "kuzhu.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Kuzhu Village. Scene: Kuzhu riverside Tujia village wooden dark timber stilted houses and gray tiled roofs along green riverbank beside old stone landing steps, wooded rural gorge background, gentle morning light, no urban towers or giant waterfall. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "laowuchang.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Laowuchang & Sky Fields. Scene: Realistic Laowuchang sky fields cultivated rectangular green farm plots on flat small clifftop plateau, tiny rustic houses, very sheer sandstone escarpment dropping into forested gorge, side viewpoint across gap, cloudy bright daylight. No impossible floating island. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "maoyan.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Maoyan River. Scene: Wide turquoise Maoyan river curving through deep gorge, layered limestone cliff walls on both banks and thick green vegetation, elevated riverbank view, no glass bridge or needle pillars. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "puguang.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Puguang Temple. Scene: Puguang Buddhist temple traditional red facade entrance and dark layered upturned tiled roof, decorative golden ridge details, stone courtyard, mature green trees, modest modern city buildings far behind, daytime eye level. No invented legible lettering. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "shiyanping.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Shiyanping Village. Scene: Shiyanping village traditional gray tiled timber Tujia stilt houses clustered amid cultivated farm plots at foot of rolling green hills, elevated rural panorama, warm late afternoon, no riverfront or giant sandstone cliffs. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "ten-mile-gallery.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Ten-Mile Gallery. Scene: Wide valley floor panorama along pedestrian boardwalk with small narrow gauge sightseeing rail track alongside, three slender sandstone peaks clustered above dense summer greenery, sunny afternoon. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "tianmen.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Tianmen Mountain. Scene: Frontal low angle looking upward at the actual huge vertical oval opening Tianmen Cave in a continuous limestone mountain wall, steep long central stone staircase rising toward arch, blue sky. No sandstone pillar forest. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "tianzi.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Tianzi Mountain. Scene: Telephoto panoramic layered forest of hundreds of slender pointed sandstone spires resembling brush tips, waves of white valley mist, distant blue ridges, pale dawn sky, no giant foreground pillar. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "tujia-park.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Tujia Folk Customs Park. Scene: Zhangjiajie Tujia Folk Customs Park large traditional multi tier timber stilt house pavilion rising beside wooded slope, carved wooden balconies gray tiled sweeping roofs, stone forecourt, soft afternoon light. Not 72 Qilou modern skyscraper. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "yangjiajie.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Yangjiajie. Scene: Yangjiajie natural great wall parallel elongated narrow quartz sandstone wall ridges, not isolated needles, green wooded tops, oblique side angle, warm overcast daylight. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    },
+    {
+      "file": "yuanjiajie.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: original travel website illustration, landscape 1536x1024. Primary request: a geographically grounded photographic-style illustration of Yuanjiajie. Scene: High viewpoint across tall separated quartz sandstone columns topped with green trees, one distinct massive narrow rectangular pillar foreground, layered distant mist, morning light. No floating rocks. Constraints: distinct composition specific to this location; no text, logos, watermarks, people, collage, borders. Natural believable terrain and architecture, no fantasy. This is illustrative, do not invent extra landmarks."
+    }
+  ]
+}
