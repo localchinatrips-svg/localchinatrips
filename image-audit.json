@@ -1,0 +1,1237 @@
+{
+  "imagePlacements": 307,
+  "exactDuplicateImages": 0,
+  "closeVisualMatchCandidatesWithin8DHashBits": [],
+  "brokenImages": 0,
+  "checks": "Decoded pixel SHA-256 and 64-bit difference hash. A city cover is also used when opening its own detail dialog; different destination and attraction placements use unique assets.",
+  "assets": [
+    {
+      "owner": "homepage hero",
+      "path": "img/great-wall.jpg"
+    },
+    {
+      "owner": "beijing",
+      "path": "img/places/forbidden-city.webp"
+    },
+    {
+      "owner": "beijing:0",
+      "path": "img/beijing/mutianyu.webp"
+    },
+    {
+      "owner": "beijing:1",
+      "path": "img/beijing/forbidden-city.webp"
+    },
+    {
+      "owner": "beijing:2",
+      "path": "img/beijing/shichahai.webp"
+    },
+    {
+      "owner": "beijing:3",
+      "path": "img/beijing/temple-of-heaven.webp"
+    },
+    {
+      "owner": "beijing:4",
+      "path": "img/beijing/summer-palace.webp"
+    },
+    {
+      "owner": "beijing:5",
+      "path": "img/beijing/jingshan.webp"
+    },
+    {
+      "owner": "beijing:6",
+      "path": "img/beijing/beihai.webp"
+    },
+    {
+      "owner": "beijing:7",
+      "path": "img/beijing/lama-temple.webp"
+    },
+    {
+      "owner": "beijing:8",
+      "path": "img/beijing/prince-gong.webp"
+    },
+    {
+      "owner": "beijing:9",
+      "path": "img/beijing/qianmen.webp"
+    },
+    {
+      "owner": "beijing:10",
+      "path": "img/beijing/798.webp"
+    },
+    {
+      "owner": "beijing:11",
+      "path": "img/beijing/gubei-simatai.webp"
+    },
+    {
+      "owner": "beijing:12",
+      "path": "img/beijing/yangmeizhu.webp"
+    },
+    {
+      "owner": "beijing:13",
+      "path": "img/beijing/shijia-museum.webp"
+    },
+    {
+      "owner": "beijing:14",
+      "path": "img/beijing/fayuan.webp"
+    },
+    {
+      "owner": "beijing:15",
+      "path": "img/beijing/tianning.webp"
+    },
+    {
+      "owner": "beijing:16",
+      "path": "img/beijing/dongjiaominxiang.webp"
+    },
+    {
+      "owner": "beijing:17",
+      "path": "img/beijing/baitasi.webp"
+    },
+    {
+      "owner": "beijing:18",
+      "path": "img/beijing/guozijian.webp"
+    },
+    {
+      "owner": "beijing:19",
+      "path": "img/beijing/wudaoying.webp"
+    },
+    {
+      "owner": "beijing:20",
+      "path": "img/beijing/ancient-observatory.webp"
+    },
+    {
+      "owner": "beijing:21",
+      "path": "img/beijing/red-brick.webp"
+    },
+    {
+      "owner": "xian",
+      "path": "img/generated/xian-city-wall.png"
+    },
+    {
+      "owner": "xian:0",
+      "path": "img/generated/xian-terracotta.png"
+    },
+    {
+      "owner": "shanghai",
+      "path": "img/places/shanghai.webp"
+    },
+    {
+      "owner": "shanghai:0",
+      "path": "img/shanghai/bund.webp"
+    },
+    {
+      "owner": "shanghai:1",
+      "path": "img/shanghai/wukang.webp"
+    },
+    {
+      "owner": "shanghai:2",
+      "path": "img/shanghai/yu-garden.webp"
+    },
+    {
+      "owner": "shanghai:3",
+      "path": "img/shanghai/museum-east.webp"
+    },
+    {
+      "owner": "shanghai:4",
+      "path": "img/shanghai/zhujiajiao.webp"
+    },
+    {
+      "owner": "shanghai:5",
+      "path": "img/shanghai/nanjing-road.webp"
+    },
+    {
+      "owner": "shanghai:6",
+      "path": "img/shanghai/lujiazui.webp"
+    },
+    {
+      "owner": "shanghai:7",
+      "path": "img/shanghai/disney.webp"
+    },
+    {
+      "owner": "shanghai:8",
+      "path": "img/shanghai/jingan.webp"
+    },
+    {
+      "owner": "shanghai:9",
+      "path": "img/shanghai/xintiandi.webp"
+    },
+    {
+      "owner": "shanghai:10",
+      "path": "img/shanghai/tianzifang.webp"
+    },
+    {
+      "owner": "shanghai:11",
+      "path": "img/shanghai/north-bund.webp"
+    },
+    {
+      "owner": "shanghai:12",
+      "path": "img/shanghai/columbia.webp"
+    },
+    {
+      "owner": "shanghai:13",
+      "path": "img/shanghai/sinan.webp"
+    },
+    {
+      "owner": "shanghai:14",
+      "path": "img/shanghai/yuyuan-road.webp"
+    },
+    {
+      "owner": "shanghai:15",
+      "path": "img/shanghai/longhua.webp"
+    },
+    {
+      "owner": "shanghai:16",
+      "path": "img/shanghai/duolun.webp"
+    },
+    {
+      "owner": "shanghai:17",
+      "path": "img/shanghai/m50.webp"
+    },
+    {
+      "owner": "shanghai:18",
+      "path": "img/shanghai/1933.webp"
+    },
+    {
+      "owner": "shanghai:19",
+      "path": "img/shanghai/yangpu-riverside.webp"
+    },
+    {
+      "owner": "shanghai:20",
+      "path": "img/shanghai/film-museum.webp"
+    },
+    {
+      "owner": "shanghai:21",
+      "path": "img/shanghai/guyi.webp"
+    },
+    {
+      "owner": "chengdu",
+      "path": "img/places/chengdu.webp"
+    },
+    {
+      "owner": "chengdu:0",
+      "path": "img/chengdu/panda-base.webp"
+    },
+    {
+      "owner": "chengdu:1",
+      "path": "img/chengdu/jinli.webp"
+    },
+    {
+      "owner": "chengdu:2",
+      "path": "img/chengdu/leshan.webp"
+    },
+    {
+      "owner": "chengdu:3",
+      "path": "img/chengdu/peoples-park.webp"
+    },
+    {
+      "owner": "chengdu:4",
+      "path": "img/chengdu/wuhou.webp"
+    },
+    {
+      "owner": "chengdu:5",
+      "path": "img/chengdu/kuanzhai.webp"
+    },
+    {
+      "owner": "chengdu:6",
+      "path": "img/chengdu/dufu.webp"
+    },
+    {
+      "owner": "chengdu:7",
+      "path": "img/chengdu/wenshu.webp"
+    },
+    {
+      "owner": "chengdu:8",
+      "path": "img/chengdu/chunxi-ifs.webp"
+    },
+    {
+      "owner": "chengdu:9",
+      "path": "img/chengdu/taikoo-li.webp"
+    },
+    {
+      "owner": "chengdu:10",
+      "path": "img/chengdu/daci.webp"
+    },
+    {
+      "owner": "chengdu:11",
+      "path": "img/chengdu/chengdu-museum.webp"
+    },
+    {
+      "owner": "chengdu:12",
+      "path": "img/chengdu/eastern-memory.webp"
+    },
+    {
+      "owner": "chengdu:13",
+      "path": "img/chengdu/qingyang.webp"
+    },
+    {
+      "owner": "chengdu:14",
+      "path": "img/chengdu/wangjiang.webp"
+    },
+    {
+      "owner": "chengdu:15",
+      "path": "img/chengdu/huanhuaxi.webp"
+    },
+    {
+      "owner": "chengdu:16",
+      "path": "img/chengdu/sichuan-museum.webp"
+    },
+    {
+      "owner": "chengdu:17",
+      "path": "img/chengdu/yongling.webp"
+    },
+    {
+      "owner": "chengdu:18",
+      "path": "img/chengdu/pengzhen.webp"
+    },
+    {
+      "owner": "chengdu:19",
+      "path": "img/chengdu/tiexiang.webp"
+    },
+    {
+      "owner": "chengdu:20",
+      "path": "img/chengdu/daoming.webp"
+    },
+    {
+      "owner": "chengdu:21",
+      "path": "img/chengdu/dujiangyan.webp"
+    },
+    {
+      "owner": "chengdu:22",
+      "path": "img/chengdu/qingcheng.webp"
+    },
+    {
+      "owner": "chengdu:23",
+      "path": "img/chengdu/sanxingdui.webp"
+    },
+    {
+      "owner": "guilin",
+      "path": "img/places/guilin.webp"
+    },
+    {
+      "owner": "zhangjiajie",
+      "path": "img/places/zhangjiajie.webp"
+    },
+    {
+      "owner": "zhangjiajie:0",
+      "path": "img/zhangjiajie/yuanjiajie.webp"
+    },
+    {
+      "owner": "zhangjiajie:1",
+      "path": "img/zhangjiajie/tianmen.webp"
+    },
+    {
+      "owner": "zhangjiajie:2",
+      "path": "img/zhangjiajie/grand-canyon.webp"
+    },
+    {
+      "owner": "zhangjiajie:3",
+      "path": "img/zhangjiajie/golden-whip.webp"
+    },
+    {
+      "owner": "zhangjiajie:4",
+      "path": "img/zhangjiajie/ten-mile-gallery.webp"
+    },
+    {
+      "owner": "zhangjiajie:5",
+      "path": "img/zhangjiajie/tianzi.webp"
+    },
+    {
+      "owner": "zhangjiajie:6",
+      "path": "img/zhangjiajie/huangshizhai.webp"
+    },
+    {
+      "owner": "zhangjiajie:7",
+      "path": "img/zhangjiajie/baofeng.webp"
+    },
+    {
+      "owner": "zhangjiajie:8",
+      "path": "img/zhangjiajie/huanglong.webp"
+    },
+    {
+      "owner": "zhangjiajie:9",
+      "path": "img/zhangjiajie/72-qilou.webp"
+    },
+    {
+      "owner": "zhangjiajie:10",
+      "path": "img/zhangjiajie/yangjiajie.webp"
+    },
+    {
+      "owner": "zhangjiajie:11",
+      "path": "img/zhangjiajie/laowuchang.webp"
+    },
+    {
+      "owner": "zhangjiajie:12",
+      "path": "img/zhangjiajie/maoyan.webp"
+    },
+    {
+      "owner": "zhangjiajie:13",
+      "path": "img/zhangjiajie/jiutian.webp"
+    },
+    {
+      "owner": "zhangjiajie:14",
+      "path": "img/zhangjiajie/kuzhu.webp"
+    },
+    {
+      "owner": "zhangjiajie:15",
+      "path": "img/zhangjiajie/puguang.webp"
+    },
+    {
+      "owner": "zhangjiajie:16",
+      "path": "img/zhangjiajie/tujia-park.webp"
+    },
+    {
+      "owner": "zhangjiajie:17",
+      "path": "img/zhangjiajie/shiyanping.webp"
+    },
+    {
+      "owner": "zhangjiajie:18",
+      "path": "img/zhangjiajie/furong.webp"
+    },
+    {
+      "owner": "zhangjiajie:19",
+      "path": "img/zhangjiajie/fenghuang.webp"
+    },
+    {
+      "owner": "lijiang",
+      "path": "img/places/lijiang.webp"
+    },
+    {
+      "owner": "dali",
+      "path": "img/places/dali.webp"
+    },
+    {
+      "owner": "hangzhou",
+      "path": "img/places/hangzhou.webp"
+    },
+    {
+      "owner": "chongqing",
+      "path": "img/places/chongqing.webp"
+    },
+    {
+      "owner": "huangshan",
+      "path": "img/places/huangshan.webp"
+    },
+    {
+      "owner": "jiuzhaigou",
+      "path": "img/places/jiuzhaigou.webp"
+    },
+    {
+      "owner": "harbin-heilongjiang",
+      "path": "img/cities/harbin-heilongjiang.webp"
+    },
+    {
+      "owner": "harbin-heilongjiang:secondary",
+      "path": "img/spots/harbin-heilongjiang-2.webp"
+    },
+    {
+      "owner": "harbin-heilongjiang:0",
+      "path": "img/generated/harbin-sophia.png"
+    },
+    {
+      "owner": "daxing-anling-heilongjiang",
+      "path": "img/cities/daxing-anling-heilongjiang.webp"
+    },
+    {
+      "owner": "daxing-anling-heilongjiang:secondary",
+      "path": "img/spots/daxing-anling-heilongjiang-2.webp"
+    },
+    {
+      "owner": "mohe-heilongjiang",
+      "path": "img/generated/mohe-winter.png"
+    },
+    {
+      "owner": "mohe-heilongjiang:secondary",
+      "path": "img/spots/mohe-heilongjiang-2.webp"
+    },
+    {
+      "owner": "yichun-heilongjiang",
+      "path": "img/cities/yichun-heilongjiang.webp"
+    },
+    {
+      "owner": "yichun-heilongjiang:secondary",
+      "path": "img/spots/yichun-heilongjiang-2.webp"
+    },
+    {
+      "owner": "mudanjiang-heilongjiang",
+      "path": "img/cities/mudanjiang-heilongjiang.webp"
+    },
+    {
+      "owner": "mudanjiang-heilongjiang:secondary",
+      "path": "img/spots/mudanjiang-heilongjiang-2.webp"
+    },
+    {
+      "owner": "qiqihar-heilongjiang",
+      "path": "img/cities/qiqihar-heilongjiang.webp"
+    },
+    {
+      "owner": "qiqihar-heilongjiang:secondary",
+      "path": "img/spots/qiqihar-heilongjiang-2.webp"
+    },
+    {
+      "owner": "yanji-jilin",
+      "path": "img/cities/yanji-jilin.webp"
+    },
+    {
+      "owner": "yanji-jilin:secondary",
+      "path": "img/spots/yanji-jilin-2.webp"
+    },
+    {
+      "owner": "changchun-jilin",
+      "path": "img/cities/changchun-jilin.webp"
+    },
+    {
+      "owner": "changchun-jilin:secondary",
+      "path": "img/spots/changchun-jilin-2.webp"
+    },
+    {
+      "owner": "baishan-jilin",
+      "path": "img/cities/baishan-jilin.webp"
+    },
+    {
+      "owner": "baishan-jilin:secondary",
+      "path": "img/spots/baishan-jilin-2.webp"
+    },
+    {
+      "owner": "hunchun-jilin",
+      "path": "img/cities/hunchun-jilin.webp"
+    },
+    {
+      "owner": "hunchun-jilin:secondary",
+      "path": "img/spots/hunchun-jilin-2.webp"
+    },
+    {
+      "owner": "ji-an-jilin",
+      "path": "img/cities/ji-an-jilin.webp"
+    },
+    {
+      "owner": "ji-an-jilin:secondary",
+      "path": "img/spots/ji-an-jilin-2.webp"
+    },
+    {
+      "owner": "tonghua-jilin",
+      "path": "img/cities/tonghua-jilin.webp"
+    },
+    {
+      "owner": "tonghua-jilin:secondary",
+      "path": "img/spots/tonghua-jilin-2.webp"
+    },
+    {
+      "owner": "dalian-liaoning",
+      "path": "img/cities/dalian-liaoning.webp"
+    },
+    {
+      "owner": "dalian-liaoning:secondary",
+      "path": "img/spots/dalian-liaoning-2.webp"
+    },
+    {
+      "owner": "shenyang-liaoning",
+      "path": "img/cities/shenyang-liaoning.webp"
+    },
+    {
+      "owner": "shenyang-liaoning:secondary",
+      "path": "img/spots/shenyang-liaoning-2.webp"
+    },
+    {
+      "owner": "benxi-liaoning",
+      "path": "img/cities/benxi-liaoning.webp"
+    },
+    {
+      "owner": "benxi-liaoning:secondary",
+      "path": "img/spots/benxi-liaoning-2.webp"
+    },
+    {
+      "owner": "dandong-liaoning",
+      "path": "img/cities/dandong-liaoning.webp"
+    },
+    {
+      "owner": "dandong-liaoning:secondary",
+      "path": "img/spots/dandong-liaoning-2.webp"
+    },
+    {
+      "owner": "panjin-liaoning",
+      "path": "img/cities/panjin-liaoning.webp"
+    },
+    {
+      "owner": "panjin-liaoning:secondary",
+      "path": "img/spots/panjin-liaoning-2.webp"
+    },
+    {
+      "owner": "jinzhou-liaoning",
+      "path": "img/cities/jinzhou-liaoning.webp"
+    },
+    {
+      "owner": "jinzhou-liaoning:secondary",
+      "path": "img/spots/jinzhou-liaoning-2.webp"
+    },
+    {
+      "owner": "hulunbuir-inner-mongolia",
+      "path": "img/cities/hulunbuir-inner-mongolia.webp"
+    },
+    {
+      "owner": "hulunbuir-inner-mongolia:secondary",
+      "path": "img/spots/hulunbuir-inner-mongolia-2.webp"
+    },
+    {
+      "owner": "arxan-inner-mongolia",
+      "path": "img/cities/arxan-inner-mongolia.webp"
+    },
+    {
+      "owner": "arxan-inner-mongolia:secondary",
+      "path": "img/spots/arxan-inner-mongolia-2.webp"
+    },
+    {
+      "owner": "ejina-banner-inner-mongolia",
+      "path": "img/cities/ejina-banner-inner-mongolia.webp"
+    },
+    {
+      "owner": "ejina-banner-inner-mongolia:secondary",
+      "path": "img/spots/ejina-banner-inner-mongolia-2.webp"
+    },
+    {
+      "owner": "hohhot-inner-mongolia",
+      "path": "img/cities/hohhot-inner-mongolia.webp"
+    },
+    {
+      "owner": "hohhot-inner-mongolia:secondary",
+      "path": "img/spots/hohhot-inner-mongolia-2.webp"
+    },
+    {
+      "owner": "ergun-inner-mongolia",
+      "path": "img/cities/ergun-inner-mongolia.webp"
+    },
+    {
+      "owner": "ergun-inner-mongolia:secondary",
+      "path": "img/spots/ergun-inner-mongolia-2.webp"
+    },
+    {
+      "owner": "manzhouli-inner-mongolia",
+      "path": "img/cities/manzhouli-inner-mongolia.webp"
+    },
+    {
+      "owner": "manzhouli-inner-mongolia:secondary",
+      "path": "img/spots/manzhouli-inner-mongolia-2.webp"
+    },
+    {
+      "owner": "yan-an-shaanxi",
+      "path": "img/cities/yan-an-shaanxi.webp"
+    },
+    {
+      "owner": "yan-an-shaanxi:secondary",
+      "path": "img/spots/yan-an-shaanxi-2.webp"
+    },
+    {
+      "owner": "hanzhong-shaanxi",
+      "path": "img/cities/hanzhong-shaanxi.webp"
+    },
+    {
+      "owner": "hanzhong-shaanxi:secondary",
+      "path": "img/spots/hanzhong-shaanxi-2.webp"
+    },
+    {
+      "owner": "yulin-shaanxi",
+      "path": "img/cities/yulin-shaanxi.webp"
+    },
+    {
+      "owner": "yulin-shaanxi:secondary",
+      "path": "img/spots/yulin-shaanxi-2.webp"
+    },
+    {
+      "owner": "baoji-shaanxi",
+      "path": "img/cities/baoji-shaanxi.webp"
+    },
+    {
+      "owner": "baoji-shaanxi:secondary",
+      "path": "img/spots/baoji-shaanxi-2.webp"
+    },
+    {
+      "owner": "xianyang-shaanxi",
+      "path": "img/cities/xianyang-shaanxi.webp"
+    },
+    {
+      "owner": "xianyang-shaanxi:secondary",
+      "path": "img/spots/xianyang-shaanxi-2.webp"
+    },
+    {
+      "owner": "urumqi-xinjiang",
+      "path": "img/cities/urumqi-xinjiang.webp"
+    },
+    {
+      "owner": "urumqi-xinjiang:secondary",
+      "path": "img/spots/urumqi-xinjiang-2.webp"
+    },
+    {
+      "owner": "altay-prefecture-xinjiang",
+      "path": "img/cities/altay-prefecture-xinjiang.webp"
+    },
+    {
+      "owner": "altay-prefecture-xinjiang:secondary",
+      "path": "img/spots/altay-prefecture-xinjiang-2.webp"
+    },
+    {
+      "owner": "kashgar-xinjiang",
+      "path": "img/cities/kashgar-xinjiang.webp"
+    },
+    {
+      "owner": "kashgar-xinjiang:secondary",
+      "path": "img/spots/kashgar-xinjiang-2.webp"
+    },
+    {
+      "owner": "ili-xinjiang",
+      "path": "img/cities/ili-xinjiang.webp"
+    },
+    {
+      "owner": "ili-xinjiang:secondary",
+      "path": "img/spots/ili-xinjiang-2.webp"
+    },
+    {
+      "owner": "yining-xinjiang",
+      "path": "img/cities/yining-xinjiang.webp"
+    },
+    {
+      "owner": "yining-xinjiang:secondary",
+      "path": "img/spots/yining-xinjiang-2.webp"
+    },
+    {
+      "owner": "korla-xinjiang",
+      "path": "img/cities/korla-xinjiang.webp"
+    },
+    {
+      "owner": "korla-xinjiang:secondary",
+      "path": "img/spots/korla-xinjiang-2.webp"
+    },
+    {
+      "owner": "dunhuang-gansu",
+      "path": "img/cities/dunhuang-gansu.webp"
+    },
+    {
+      "owner": "dunhuang-gansu:secondary",
+      "path": "img/spots/dunhuang-gansu-2.webp"
+    },
+    {
+      "owner": "lanzhou-gansu",
+      "path": "img/cities/lanzhou-gansu.webp"
+    },
+    {
+      "owner": "lanzhou-gansu:secondary",
+      "path": "img/spots/lanzhou-gansu-2.webp"
+    },
+    {
+      "owner": "gannan-gansu",
+      "path": "img/cities/gannan-gansu.webp"
+    },
+    {
+      "owner": "gannan-gansu:secondary",
+      "path": "img/spots/gannan-gansu-2.webp"
+    },
+    {
+      "owner": "zhangye-gansu",
+      "path": "img/cities/zhangye-gansu.webp"
+    },
+    {
+      "owner": "zhangye-gansu:secondary",
+      "path": "img/spots/zhangye-gansu-2.webp"
+    },
+    {
+      "owner": "wuwei-gansu",
+      "path": "img/cities/wuwei-gansu.webp"
+    },
+    {
+      "owner": "wuwei-gansu:secondary",
+      "path": "img/spots/wuwei-gansu-2.webp"
+    },
+    {
+      "owner": "tianshui-gansu",
+      "path": "img/cities/tianshui-gansu.webp"
+    },
+    {
+      "owner": "tianshui-gansu:secondary",
+      "path": "img/spots/tianshui-gansu-2.webp"
+    },
+    {
+      "owner": "xining-qinghai",
+      "path": "img/cities/xining-qinghai.webp"
+    },
+    {
+      "owner": "xining-qinghai:secondary",
+      "path": "img/spots/xining-qinghai-2.webp"
+    },
+    {
+      "owner": "delingha-qinghai",
+      "path": "img/cities/delingha-qinghai.webp"
+    },
+    {
+      "owner": "delingha-qinghai:secondary",
+      "path": "img/spots/delingha-qinghai-2.webp"
+    },
+    {
+      "owner": "golmud-qinghai",
+      "path": "img/cities/golmud-qinghai.webp"
+    },
+    {
+      "owner": "golmud-qinghai:secondary",
+      "path": "img/spots/golmud-qinghai-2.webp"
+    },
+    {
+      "owner": "mangya-qinghai",
+      "path": "img/cities/mangya-qinghai.webp"
+    },
+    {
+      "owner": "mangya-qinghai:secondary",
+      "path": "img/spots/mangya-qinghai-2.webp"
+    },
+    {
+      "owner": "qilian-qinghai",
+      "path": "img/cities/qilian-qinghai.webp"
+    },
+    {
+      "owner": "qilian-qinghai:secondary",
+      "path": "img/spots/qilian-qinghai-2.webp"
+    },
+    {
+      "owner": "mado-qinghai",
+      "path": "img/cities/mado-qinghai.webp"
+    },
+    {
+      "owner": "mado-qinghai:secondary",
+      "path": "img/spots/mado-qinghai-2.webp"
+    },
+    {
+      "owner": "yinchuan-ningxia",
+      "path": "img/cities/yinchuan-ningxia.webp"
+    },
+    {
+      "owner": "yinchuan-ningxia:secondary",
+      "path": "img/spots/yinchuan-ningxia-2.webp"
+    },
+    {
+      "owner": "zhongwei-ningxia",
+      "path": "img/cities/zhongwei-ningxia.webp"
+    },
+    {
+      "owner": "zhongwei-ningxia:secondary",
+      "path": "img/spots/zhongwei-ningxia-2.webp"
+    },
+    {
+      "owner": "shizuishan-ningxia",
+      "path": "img/cities/shizuishan-ningxia.webp"
+    },
+    {
+      "owner": "shizuishan-ningxia:secondary",
+      "path": "img/spots/shizuishan-ningxia-2.webp"
+    },
+    {
+      "owner": "guyuan-ningxia",
+      "path": "img/cities/guyuan-ningxia.webp"
+    },
+    {
+      "owner": "guyuan-ningxia:secondary",
+      "path": "img/spots/guyuan-ningxia-2.webp"
+    },
+    {
+      "owner": "wuzhong-ningxia",
+      "path": "img/cities/wuzhong-ningxia.webp"
+    },
+    {
+      "owner": "wuzhong-ningxia:secondary",
+      "path": "img/spots/wuzhong-ningxia-2.webp"
+    },
+    {
+      "owner": "qingtongxia-ningxia",
+      "path": "img/cities/qingtongxia-ningxia.webp"
+    },
+    {
+      "owner": "qingtongxia-ningxia:secondary",
+      "path": "img/spots/qingtongxia-ningxia-2.webp"
+    },
+    {
+      "owner": "changsha-hunan",
+      "path": "img/cities/changsha-hunan.webp"
+    },
+    {
+      "owner": "changsha-hunan:secondary",
+      "path": "img/spots/changsha-hunan-2.webp"
+    },
+    {
+      "owner": "chenzhou-hunan",
+      "path": "img/cities/chenzhou-hunan.webp"
+    },
+    {
+      "owner": "chenzhou-hunan:secondary",
+      "path": "img/spots/chenzhou-hunan-2.webp"
+    },
+    {
+      "owner": "shaoshan-hunan",
+      "path": "img/cities/shaoshan-hunan.webp"
+    },
+    {
+      "owner": "shaoshan-hunan:secondary",
+      "path": "img/spots/shaoshan-hunan-2.webp"
+    },
+    {
+      "owner": "xiangxi-prefecture-hunan",
+      "path": "img/cities/xiangxi-prefecture-hunan.webp"
+    },
+    {
+      "owner": "xiangxi-prefecture-hunan:secondary",
+      "path": "img/spots/xiangxi-prefecture-hunan-2.webp"
+    },
+    {
+      "owner": "hengyang-hunan",
+      "path": "img/cities/hengyang-hunan.webp"
+    },
+    {
+      "owner": "hengyang-hunan:secondary",
+      "path": "img/spots/hengyang-hunan-2.webp"
+    },
+    {
+      "owner": "wuhan-hubei",
+      "path": "img/cities/wuhan-hubei.webp"
+    },
+    {
+      "owner": "wuhan-hubei:secondary",
+      "path": "img/spots/wuhan-hubei-2.webp"
+    },
+    {
+      "owner": "yichang-hubei",
+      "path": "img/cities/yichang-hubei.webp"
+    },
+    {
+      "owner": "yichang-hubei:secondary",
+      "path": "img/spots/yichang-hubei-2.webp"
+    },
+    {
+      "owner": "shennongjia-hubei",
+      "path": "img/cities/shennongjia-hubei.webp"
+    },
+    {
+      "owner": "shennongjia-hubei:secondary",
+      "path": "img/spots/shennongjia-hubei-2.webp"
+    },
+    {
+      "owner": "xiangyang-hubei",
+      "path": "img/cities/xiangyang-hubei.webp"
+    },
+    {
+      "owner": "xiangyang-hubei:secondary",
+      "path": "img/spots/xiangyang-hubei-2.webp"
+    },
+    {
+      "owner": "shiyan-hubei",
+      "path": "img/cities/shiyan-hubei.webp"
+    },
+    {
+      "owner": "shiyan-hubei:secondary",
+      "path": "img/spots/shiyan-hubei-2.webp"
+    },
+    {
+      "owner": "xuan-en-hubei",
+      "path": "img/cities/xuan-en-hubei.webp"
+    },
+    {
+      "owner": "xuan-en-hubei:secondary",
+      "path": "img/spots/xuan-en-hubei-2.webp"
+    },
+    {
+      "owner": "tianjin-tianjin",
+      "path": "img/cities/tianjin-tianjin.webp"
+    },
+    {
+      "owner": "tianjin-tianjin:secondary",
+      "path": "img/spots/tianjin-tianjin-2.webp"
+    },
+    {
+      "owner": "luoyang-henan",
+      "path": "img/cities/luoyang-henan.webp"
+    },
+    {
+      "owner": "luoyang-henan:secondary",
+      "path": "img/spots/luoyang-henan-2.webp"
+    },
+    {
+      "owner": "zhengzhou-henan",
+      "path": "img/cities/zhengzhou-henan.webp"
+    },
+    {
+      "owner": "zhengzhou-henan:secondary",
+      "path": "img/spots/zhengzhou-henan-2.webp"
+    },
+    {
+      "owner": "kaifeng-henan",
+      "path": "img/cities/kaifeng-henan.webp"
+    },
+    {
+      "owner": "kaifeng-henan:secondary",
+      "path": "img/spots/kaifeng-henan-2.webp"
+    },
+    {
+      "owner": "anyang-henan",
+      "path": "img/cities/anyang-henan.webp"
+    },
+    {
+      "owner": "anyang-henan:secondary",
+      "path": "img/spots/anyang-henan-2.webp"
+    },
+    {
+      "owner": "xinxiang-henan",
+      "path": "img/cities/xinxiang-henan.webp"
+    },
+    {
+      "owner": "xinxiang-henan:secondary",
+      "path": "img/spots/xinxiang-henan-2.webp"
+    },
+    {
+      "owner": "xinyang-henan",
+      "path": "img/cities/xinyang-henan.webp"
+    },
+    {
+      "owner": "xinyang-henan:secondary",
+      "path": "img/spots/xinyang-henan-2.webp"
+    },
+    {
+      "owner": "qinhuangdao-hebei",
+      "path": "img/cities/qinhuangdao-hebei.webp"
+    },
+    {
+      "owner": "qinhuangdao-hebei:secondary",
+      "path": "img/spots/qinhuangdao-hebei-2.webp"
+    },
+    {
+      "owner": "chengde-hebei",
+      "path": "img/cities/chengde-hebei.webp"
+    },
+    {
+      "owner": "chengde-hebei:secondary",
+      "path": "img/spots/chengde-hebei-2.webp"
+    },
+    {
+      "owner": "handan-hebei",
+      "path": "img/cities/handan-hebei.webp"
+    },
+    {
+      "owner": "handan-hebei:secondary",
+      "path": "img/spots/handan-hebei-2.webp"
+    },
+    {
+      "owner": "shijiazhuang-hebei",
+      "path": "img/cities/shijiazhuang-hebei.webp"
+    },
+    {
+      "owner": "shijiazhuang-hebei:secondary",
+      "path": "img/spots/shijiazhuang-hebei-2.webp"
+    },
+    {
+      "owner": "tangshan-hebei",
+      "path": "img/cities/tangshan-hebei.webp"
+    },
+    {
+      "owner": "tangshan-hebei:secondary",
+      "path": "img/spots/tangshan-hebei-2.webp"
+    },
+    {
+      "owner": "zhangjiakou-hebei",
+      "path": "img/cities/zhangjiakou-hebei.webp"
+    },
+    {
+      "owner": "zhangjiakou-hebei:secondary",
+      "path": "img/spots/zhangjiakou-hebei-2.webp"
+    },
+    {
+      "owner": "qingdao-shandong",
+      "path": "img/cities/qingdao-shandong.webp"
+    },
+    {
+      "owner": "qingdao-shandong:secondary",
+      "path": "img/spots/qingdao-shandong-2.webp"
+    },
+    {
+      "owner": "weihai-shandong",
+      "path": "img/cities/weihai-shandong.webp"
+    },
+    {
+      "owner": "weihai-shandong:secondary",
+      "path": "img/spots/weihai-shandong-2.webp"
+    },
+    {
+      "owner": "yantai-shandong",
+      "path": "img/cities/yantai-shandong.webp"
+    },
+    {
+      "owner": "yantai-shandong:secondary",
+      "path": "img/spots/yantai-shandong-2.webp"
+    },
+    {
+      "owner": "jinan-shandong",
+      "path": "img/cities/jinan-shandong.webp"
+    },
+    {
+      "owner": "jinan-shandong:secondary",
+      "path": "img/spots/jinan-shandong-2.webp"
+    },
+    {
+      "owner": "rizhao-shandong",
+      "path": "img/cities/rizhao-shandong.webp"
+    },
+    {
+      "owner": "rizhao-shandong:secondary",
+      "path": "img/spots/rizhao-shandong-2.webp"
+    },
+    {
+      "owner": "qufu-shandong",
+      "path": "img/cities/qufu-shandong.webp"
+    },
+    {
+      "owner": "qufu-shandong:secondary",
+      "path": "img/spots/qufu-shandong-2.webp"
+    },
+    {
+      "owner": "datong-shanxi",
+      "path": "img/cities/datong-shanxi.webp"
+    },
+    {
+      "owner": "datong-shanxi:secondary",
+      "path": "img/spots/datong-shanxi-2.webp"
+    },
+    {
+      "owner": "taiyuan-shanxi",
+      "path": "img/cities/taiyuan-shanxi.webp"
+    },
+    {
+      "owner": "taiyuan-shanxi:secondary",
+      "path": "img/spots/taiyuan-shanxi-2.webp"
+    },
+    {
+      "owner": "linfen-shanxi",
+      "path": "img/cities/linfen-shanxi.webp"
+    },
+    {
+      "owner": "linfen-shanxi:secondary",
+      "path": "img/spots/linfen-shanxi-2.webp"
+    },
+    {
+      "owner": "yuncheng-shanxi",
+      "path": "img/cities/yuncheng-shanxi.webp"
+    },
+    {
+      "owner": "yuncheng-shanxi:secondary",
+      "path": "img/spots/yuncheng-shanxi-2.webp"
+    },
+    {
+      "owner": "changzhi-shanxi",
+      "path": "img/cities/changzhi-shanxi.webp"
+    },
+    {
+      "owner": "changzhi-shanxi:secondary",
+      "path": "img/spots/changzhi-shanxi-2.webp"
+    },
+    {
+      "owner": "jincheng-shanxi",
+      "path": "img/cities/jincheng-shanxi.webp"
+    },
+    {
+      "owner": "jincheng-shanxi:secondary",
+      "path": "img/spots/jincheng-shanxi-2.webp"
+    },
+    {
+      "owner": "wuyuan-jiangxi",
+      "path": "img/cities/wuyuan-jiangxi.webp"
+    },
+    {
+      "owner": "wuyuan-jiangxi:secondary",
+      "path": "img/spots/wuyuan-jiangxi-2.webp"
+    },
+    {
+      "owner": "jingdezhen-jiangxi",
+      "path": "img/cities/jingdezhen-jiangxi.webp"
+    },
+    {
+      "owner": "jingdezhen-jiangxi:secondary",
+      "path": "img/spots/jingdezhen-jiangxi-2.webp"
+    },
+    {
+      "owner": "shangrao-jiangxi",
+      "path": "img/cities/shangrao-jiangxi.webp"
+    },
+    {
+      "owner": "shangrao-jiangxi:secondary",
+      "path": "img/spots/shangrao-jiangxi-2.webp"
+    },
+    {
+      "owner": "nanchang-jiangxi",
+      "path": "img/cities/nanchang-jiangxi.webp"
+    },
+    {
+      "owner": "nanchang-jiangxi:secondary",
+      "path": "img/spots/nanchang-jiangxi-2.webp"
+    },
+    {
+      "owner": "jiujiang-jiangxi",
+      "path": "img/cities/jiujiang-jiangxi.webp"
+    },
+    {
+      "owner": "jiujiang-jiangxi:secondary",
+      "path": "img/spots/jiujiang-jiangxi-2.webp"
+    },
+    {
+      "owner": "yichun-jiangxi",
+      "path": "img/cities/yichun-jiangxi.webp"
+    },
+    {
+      "owner": "yichun-jiangxi:secondary",
+      "path": "img/spots/yichun-jiangxi-2.webp"
+    },
+    {
+      "owner": "guangzhou-guangdong",
+      "path": "img/cities/guangzhou-guangdong.webp"
+    },
+    {
+      "owner": "guangzhou-guangdong:secondary",
+      "path": "img/spots/guangzhou-guangdong-2.webp"
+    },
+    {
+      "owner": "xuancheng-anhui",
+      "path": "img/cities/xuancheng-anhui.webp"
+    },
+    {
+      "owner": "xuancheng-anhui:secondary",
+      "path": "img/spots/xuancheng-anhui-2.webp"
+    },
+    {
+      "owner": "hefei-anhui",
+      "path": "img/cities/hefei-anhui.webp"
+    },
+    {
+      "owner": "hefei-anhui:secondary",
+      "path": "img/spots/hefei-anhui-2.webp"
+    },
+    {
+      "owner": "she-county-anhui",
+      "path": "img/cities/she-county-anhui.webp"
+    },
+    {
+      "owner": "she-county-anhui:secondary",
+      "path": "img/spots/she-county-anhui-2.webp"
+    },
+    {
+      "owner": "wuhu-anhui",
+      "path": "img/cities/wuhu-anhui.webp"
+    },
+    {
+      "owner": "wuhu-anhui:secondary",
+      "path": "img/spots/wuhu-anhui-2.webp"
+    },
+    {
+      "owner": "anqing-anhui",
+      "path": "img/cities/anqing-anhui.webp"
+    },
+    {
+      "owner": "anqing-anhui:secondary",
+      "path": "img/spots/anqing-anhui-2.webp"
+    },
+    {
+      "owner": "lu-an-anhui",
+      "path": "img/cities/lu-an-anhui.webp"
+    },
+    {
+      "owner": "lu-an-anhui:secondary",
+      "path": "img/spots/lu-an-anhui-2.webp"
+    }
+  ]
+}
