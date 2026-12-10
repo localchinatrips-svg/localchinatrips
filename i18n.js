@@ -54,5 +54,5 @@ function themeText(theme){const l=TRANSLATIONS[currentLang]?.themes[theme.id];re
 function applyLanguage(lang){currentLang=TRANSLATIONS[lang]?lang:'en';document.documentElement.lang=currentLang==='zh'?'zh-CN':currentLang;document.getElementById('language').value=currentLang;try{localStorage.setItem('lingyi-language',currentLang)}catch(e){}for(const [node,orig] of originalNodes){const raw=orig.trim();node.nodeValue=orig.replace(raw,t(raw))}for(const [el,key,orig] of originalAttrs)el.setAttribute(key,t(orig));document.title=currentLang==='zh'?'凌亿商旅 | 定制中国之旅':currentLang==='id'?'Lingyi China Travel | Jelajahi China dengan Caramu':'Lingyi China Travel | Discover China, your way';renderRegions();renderCities();setTheme(activeTheme);renderFaq();renderQuickOptions();renderSelectedPlaces();if(dialog.open)updateCityDialog(activeCity)}
 
 // Keep the registered company name in Chinese in every language.
-TRANSLATIONS.zh.ui['This website is designed and operated by 杭州凌柒凌亿网络科技有限公司.']="此网站由杭州凌柒凌亿网络科技有限公司设计并运营。";
-TRANSLATIONS.id.ui['This website is designed and operated by 杭州凌柒凌亿网络科技有限公司.']="Website ini dirancang dan dioperasikan oleh 杭州凌柒凌亿网络科技有限公司.";
+TRANSLATIONS.zh.ui['This website is designed and operated by 杭州凌伊科技有限公司.']="此网站由杭州凌伊科技有限公司设计并运营。";
+TRANSLATIONS.id.ui['This website is designed and operated by 杭州凌伊科技有限公司.']="Website ini dirancang dan dioperasikan oleh 杭州凌伊科技有限公司.";

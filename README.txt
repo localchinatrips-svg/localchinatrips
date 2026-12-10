@@ -82,5 +82,5 @@ https://whc.unesco.org/en/list/779/; https://www.cdylbwg.org/.
 Built-in image-generation prompts: img/chengdu/asset-notes.json.
 
 Footer company credit is translated with the selected language (EN / ID / 中文).
-The registered company name remains 杭州凌柒凌亿网络科技有限公司.
+The registered company name remains 杭州凌伊科技有限公司.
 English is the initial language; a visitor’s explicitly saved language choice is respected.
